@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>View Courses</title>
+  <style>
+    body {
+      background-image: url("images/bg.jpg.jpg");
+      background-size: cover;
+      background-position: center;
+      font-family: Arial, sans-serif;
+      color: #fff;
+      margin: 0;
+      padding: 2rem;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 30px;
+      text-shadow: 2px 2px 4px #000;
+    }
+
+    .course-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
+    }
+
+    .course-card {
+      background-color: rgba(0, 0, 0, 0.7);
+      border-left: 5px solid #00bcd4;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+      transition: transform 0.2s ease;
+    }
+
+    .course-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .course-title {
+      font-size: 20px;
+      font-weight: bold;
+      color: #00ffff;
+      margin-bottom: 10px;
+    }
+
+    .course-label {
+      color: #ccc;
+      font-weight: bold;
+    }
+
+     .back-arrow {
+      position: fixed;
+      bottom: 20px;
+      left: 20px;
+      font-size: 18px;
+      text-decoration: none;
+      color: white;
+      background: rgba(0,0,0,0.6);
+      padding: 10px;
+      border-radius: 50%;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>Available Courses</h2>
+<button class="back-arrow" onclick="goBack()">← Back</button>
+  <div class="course-container">
+    <div class="course-card">
+      <div class="course-title">Introduction to Web Development</div>
+      <p><span class="course-label">Duration:</span> 6 weeks</p>
+      <p><span class="course-label">Description:</span> Learn the basics of HTML, CSS, and JavaScript.</p>
+      <p><span class="course-label">Instructor:</span> Jane Doe</p>
+      <p><span class="course-label">Category:</span> Web Development</p>
+      <p><span class="course-label">Level:</span> Beginner</p>
+      <p><span class="course-label">Start Date:</span> 2025/08/01</p>
+    </div>
+
+    <div class="course-card">
+      <div class="course-title">Data Structures & Algorithms</div>
+      <p><span class="course-label">Duration:</span> 12 weeks</p>
+      <p><span class="course-label">Description:</span> Master core data structures and problem-solving.</p>
+      <p><span class="course-label">Instructor:</span> Alice Semses</p>
+      <p><span class="course-label">Category:</span> Computer Science</p>
+      <p><span class="course-label">Level:</span> Intermediate</p>
+      <p><span class="course-label">Start Date:</span> 2025/10/12</p>
+    </div>
+
+    <div class="course-card">
+      <div class="course-title">React.js for Beginners</div>
+      <p><span class="course-label">Duration:</span> 24 weeks</p>
+      <p><span class="course-label">Description:</span> Build dynamic UIs using React.js.</p>
+      <p><span class="course-label">Instructor:</span> Tom Holland</p>
+      <p><span class="course-label">Category:</span> Frontend</p>
+      <p><span class="course-label">Level:</span> Beginner</p>
+      <p><span class="course-label">Start Date:</span> 2025/11/30</p>
+    </div>
+
+</body>
+</html>
+
+
+

@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Dashboard - OCMS</title>
+  <link rel="stylesheet" href="styles.css" />
+  
+
+</head>
+<body>
+<button class="back-arrow" onclick="goBack()">← Back</button>
+  <header>
+    <h1>OCMS</h1>
+    <nav>
+      <a href="homepage.html">Dashboard</a>
+      <a href="login.html" id="logout-link">Logout</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="dashboard">
+      <h2 id="welcome-message">Welcome, User!</h2>
+
+      <div class="dashboard-cards">
+        <a href="viewcourse.html" class="card" tabindex="0">
+          <h3>View Courses</h3>
+          <p>Browse all available courses.</p>
+        </a>
+
+        <a href="enrollment.html" class="card" tabindex="0">
+          <h3>My Enrollments</h3>
+          <p>Check your enrolled courses.</p>
+        </a>
+
+        <a href="addcourse.html" class="card" tabindex="0">
+          <h3>Add New Course</h3>
+          <p>Admin only: Add courses here.</p>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Online Course Management System</p>
+  </footer>
+
+  <script src="script.js"></script>
+  
+
+</body>
+</html>
+

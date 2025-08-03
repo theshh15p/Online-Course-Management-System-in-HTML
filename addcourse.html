@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Add Course</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <button class="back-arrow" onclick="goBack()">← Back</button>
+  <main class="container">
+    <h2>Add New Course</h2>
+    <form class="form" id="addCourseForm">
+      <label for="title">Course Title:</label>
+      <input type="text" id="title" name="title" required />
+
+      <label for="description">Description:</label>
+      <textarea id="description" name="description" rows="4" required></textarea>
+
+      <label for="duration">Duration (e.g., 6 weeks):</label>
+      <input type="text" id="duration" name="duration" required />
+
+      <label for="instructor">Instructor:</label>
+      <input type="text" id="instructor" name="instructor" required />
+
+      <button type="submit">Add Course</button>
+    </form>
+  </main>
+</body>
+</html>
